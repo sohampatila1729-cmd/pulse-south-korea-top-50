@@ -1,0 +1,103 @@
+{
+  "matched": {
+    "pairs": 175,
+    "mean_delta": -27.38415590573589,
+    "lower": 126,
+    "interval": [
+      -32.684613327307375,
+      -21.971671467451632
+    ]
+  },
+  "album_scored_tracks": 217,
+  "album_interval": [
+    86.32176647651362,
+    129.2716837240815
+  ],
+  "threshold": {
+    "1": {
+      "events": 822,
+      "tracks": 221,
+      "scored": 800,
+      "censored": 54,
+      "mean_momentum": 17.309874495,
+      "mean_recovery": 1.46037499875,
+      "median_retention": 2,
+      "retained_day3": 0.4642736725079052,
+      "retained_day7": 0.2436666058258492
+    },
+    "2": {
+      "events": 499,
+      "tracks": 187,
+      "scored": 484,
+      "censored": 31,
+      "mean_momentum": 16.443044712809918,
+      "mean_recovery": 1.4710743760330578,
+      "median_retention": 2,
+      "retained_day3": 0.4298960958220071,
+      "retained_day7": 0.20994152125195656
+    },
+    "7": {
+      "events": 151,
+      "tracks": 97,
+      "scored": 142,
+      "censored": 12,
+      "mean_momentum": 15.079345056338028,
+      "mean_recovery": 1.3092722957746479,
+      "median_retention": 2,
+      "retained_day3": 0.4075270554030044,
+      "retained_day7": 0.24651296766846506
+    }
+  },
+  "bottom_ten": {
+    "first": {
+      "events": 184,
+      "tracks": 184,
+      "scored": 179,
+      "censored": 23,
+      "mean_momentum": 30.37739894972067,
+      "mean_recovery": 2.6071694636871507,
+      "median_retention": 2,
+      "retained_day3": 0.43162055335968386,
+      "retained_day7": 0.28656126482213445
+    },
+    "return": {
+      "events": 744,
+      "tracks": 203,
+      "scored": 725,
+      "censored": 39,
+      "mean_momentum": 16.42523331862069,
+      "mean_recovery": 1.4525976993103449,
+      "median_retention": 2,
+      "retained_day3": 0.437444115826398,
+      "retained_day7": 0.2170142662522666
+    }
+  },
+  "alt_identity": {
+    "titles": [
+      "3d (feat. jack harlow)",
+      "angel pt. 1 (feat. jimin of bts, jvke & muni long)",
+      "armageddon",
+      "carnival",
+      "seven (feat. latto) (explicit ver.)",
+      "seven (feat. latto) (instrumental)",
+      "smeraldo garden marching band (feat. loco)",
+      "spicy",
+      "spot!",
+      "supernova",
+      "too much"
+    ],
+    "distinct": 526,
+    "events": 816,
+    "tracks": 217,
+    "scored": 794,
+    "censored": 53,
+    "mean_momentum": 17.148668157439296,
+    "mean_recovery": 1.4573467674223342,
+    "median_retention": 2,
+    "retained_day3": 0.4627766040253531,
+    "retained_day7": 0.23919129221792398,
+    "album_index": 103.86274672788144,
+    "proxy_leader": "Sudden Shower",
+    "armageddon_returns": 1
+  }
+}

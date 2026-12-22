@@ -1,0 +1,181 @@
+{
+  "event_counts": {
+    "boundary": 300,
+    "first_observed": 482,
+    "reentry": 822,
+    "history_gap": 41
+  },
+  "tracks": 537,
+  "multiple_returns": 131,
+  "gap_median": 2.0,
+  "matched_tracks": 175,
+  "matched_first": 46.47046647230321,
+  "matched_return": 19.086310639824486,
+  "album_index": 105.73024732117959,
+  "index_equal_tracks": 97.24526002710563,
+  "index_gap_2plus": 85.07169318798854,
+  "index_fixed_type": 107.78857465529697,
+  "index_with_zeros": 105.73024732117959,
+  "zero_sensitive": 0,
+  "cohorts": {
+    "first_observed": {
+      "events": 482,
+      "tracks": 482,
+      "scored": 469,
+      "censored": 95,
+      "mean_momentum": 40.21866977068013,
+      "mean_recovery": 2.036282871357498,
+      "median_retention": 5,
+      "retained_day3": 0.6528595107516715,
+      "retained_day7": 0.4547103169375887
+    },
+    "reentry": {
+      "events": 822,
+      "tracks": 221,
+      "scored": 800,
+      "censored": 54,
+      "mean_momentum": 17.30987457482993,
+      "mean_recovery": 1.460375,
+      "median_retention": 2,
+      "retained_day3": 0.4642736725079052,
+      "retained_day7": 0.2436666058258492
+    },
+    "gap_2plus": {
+      "events": 499,
+      "tracks": 187,
+      "scored": 484,
+      "censored": 31,
+      "mean_momentum": 16.44304477989543,
+      "mean_recovery": 1.4710743801652892,
+      "median_retention": 2,
+      "retained_day3": 0.4298960958220071,
+      "retained_day7": 0.20994152125195656
+    },
+    "single": {
+      "events": 472,
+      "tracks": 142,
+      "scored": 460,
+      "censored": 25,
+      "mean_momentum": 16.89833998816918,
+      "mean_recovery": 1.386231884057971,
+      "median_retention": 2,
+      "retained_day3": 0.4416834243033611,
+      "retained_day7": 0.23088057371732545
+    },
+    "album": {
+      "events": 350,
+      "tracks": 80,
+      "scored": 340,
+      "censored": 29,
+      "mean_momentum": 17.866656662665065,
+      "mean_recovery": 1.560686274509804,
+      "median_retention": 2,
+      "retained_day3": 0.4947041243275553,
+      "retained_day7": 0.260895748646198
+    },
+    "compilation": {
+      "events": 0,
+      "tracks": 0,
+      "scored": 0,
+      "censored": 0,
+      "mean_momentum": null,
+      "mean_recovery": null,
+      "median_retention": null,
+      "retained_day3": null,
+      "retained_day7": null
+    },
+    "explicit": {
+      "events": 37,
+      "tracks": 18,
+      "scored": 36,
+      "censored": 1,
+      "mean_momentum": 18.41449357520786,
+      "mean_recovery": 1.1907407407407407,
+      "median_retention": 3,
+      "retained_day3": 0.5945945945945946,
+      "retained_day7": 0.23783783783783782
+    },
+    "clean": {
+      "events": 785,
+      "tracks": 203,
+      "scored": 764,
+      "censored": 53,
+      "mean_momentum": 17.25782446486448,
+      "mean_recovery": 1.4730802792321116,
+      "median_retention": 2,
+      "retained_day3": 0.4580851438785529,
+      "retained_day7": 0.24407980325011927
+    },
+    "duration_under_3": {
+      "events": 371,
+      "tracks": 95,
+      "scored": 357,
+      "censored": 29,
+      "mean_momentum": 17.274428819146706,
+      "mean_recovery": 1.5081699346405228,
+      "median_retention": 2,
+      "retained_day3": 0.46407065435568046,
+      "retained_day7": 0.2528522973673986
+    },
+    "duration_3_to_under_4": {
+      "events": 364,
+      "tracks": 104,
+      "scored": 357,
+      "censored": 21,
+      "mean_momentum": 17.309195106614073,
+      "mean_recovery": 1.4040149393090569,
+      "median_retention": 2,
+      "retained_day3": 0.4626623376623377,
+      "retained_day7": 0.2387158438763532
+    },
+    "duration_4plus": {
+      "events": 87,
+      "tracks": 22,
+      "scored": 86,
+      "censored": 4,
+      "mean_momentum": 17.459836260085428,
+      "mean_recovery": 1.4959302325581396,
+      "median_retention": 2,
+      "retained_day3": 0.47126436781609193,
+      "retained_day7": 0.22647935291613452
+    },
+    "tracks_1": {
+      "events": 141,
+      "tracks": 46,
+      "scored": 140,
+      "censored": 3,
+      "mean_momentum": 18.53002915451895,
+      "mean_recovery": 1.686904761904762,
+      "median_retention": 2,
+      "retained_day3": 0.4397163120567376,
+      "retained_day7": 0.21795537104307217
+    },
+    "tracks_2_to_6": {
+      "events": 324,
+      "tracks": 91,
+      "scored": 313,
+      "censored": 21,
+      "mean_momentum": 16.162205776879443,
+      "mean_recovery": 1.250479233226837,
+      "median_retention": 2,
+      "retained_day3": 0.44312169312169314,
+      "retained_day7": 0.2421702037931133
+    },
+    "tracks_7plus": {
+      "events": 357,
+      "tracks": 85,
+      "scored": 347,
+      "censored": 30,
+      "mean_momentum": 17.852810288380482,
+      "mean_recovery": 1.5583093179634966,
+      "median_retention": 2,
+      "retained_day3": 0.49336305950951814,
+      "retained_day7": 0.25553394797058077
+    }
+  },
+  "source_sha256": "3d131d568c37fab12e85a5e9d919b754e809ced1a855e5e0fc48089b9cf69fc4",
+  "start": "2024-05-18",
+  "end": "2025-11-27",
+  "usable_rows": 27700,
+  "excluded_rows": 100
+}

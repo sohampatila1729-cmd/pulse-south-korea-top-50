@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="360" viewBox="0 0 1040 360" role="img" aria-labelledby="title desc"><title id="title">Estimated chart retention</title><desc id="desc">Seven days after entry, 45.5% of first observations and 24.4% of re-entries were still charting.</desc><rect width="1040" height="360" rx="18" fill="#111320"/>
+<text x="32" y="42" fill="#fafbff" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">How long do tracks stay in the Top 50?</text>
+<text x="1000" y="40" fill="#bdaaff" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="end">P U L S E    /    S O U T H   K O R E A</text>
+<text x="73" y="288.0" fill="#B2B7D0" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="end">0%</text>
+<path d="M86 283.0H759" stroke="#303449"/>
+<text x="73" y="238.25" fill="#B2B7D0" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="end">25%</text>
+<path d="M86 233.25H759" stroke="#303449"/>
+<text x="73" y="188.5" fill="#B2B7D0" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="end">50%</text>
+<path d="M86 183.5H759" stroke="#303449"/>
+<text x="73" y="138.75" fill="#B2B7D0" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="end">75%</text>
+<path d="M86 133.75H759" stroke="#303449"/>
+<text x="73" y="89.0" fill="#B2B7D0" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="end">100%</text>
+<path d="M86 84.0H759" stroke="#303449"/>
+<text x="86.0" y="306" fill="#B2B7D0" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="132.41" y="306" fill="#B2B7D0" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">3</text>
+<text x="225.24" y="306" fill="#B2B7D0" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">7</text>
+<text x="387.69" y="306" fill="#B2B7D0" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">14</text>
+<text x="550.14" y="306" fill="#B2B7D0" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">21</text>
+<text x="759.0" y="306" fill="#B2B7D0" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">30</text>
+<path d="M225.24 76V283" stroke="#9fa4ba" stroke-dasharray="4 5"/>
+<text x="804" y="94" fill="#D4D6E9" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="start">STILL CHARTING ON DAY 7</text>
+<path d="M86 84H109.21V128.18H132.41V153.08H155.62V172.17H178.83V182.67H202.03V189.93H225.24V192.51H248.45V195.99H271.66V199.08H294.86V200.93H318.07V203.73H341.28V206.52H364.48V210.94H387.69V211.43H410.9V212.41H434.1V215.86H457.31V215.86H480.52V217.85H503.72V219.34H526.93V220.84H550.14V222.43H573.34V223.49H596.55V223.49H619.76V224.56H642.97V225.12H666.17V226.86H689.38V226.86H712.59V227.44H735.79V229.78H759.0V231.56" fill="none" stroke="#6CE0CA" stroke-width="3" stroke-linejoin="round"/><circle fill="#6CE0CA" cx="225.24" cy="192.51" r="5"/>
+<text x="804" y="147" fill="#6CE0CA" font-family="Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start">45.5%</text>
+<text x="804" y="171" fill="#f1f1ff" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">First observations</text>
+<path d="M86 84H109.21V151.79H132.41V190.61H155.62V207.65H178.83V221.01H202.03V230.92H225.24V234.51H248.45V238.92H271.66V242.31H294.86V244.75H318.07V247.73H341.28V249.09H364.48V252.12H387.69V253.5H410.9V255.43H434.1V256.81H457.31V257.36H480.52V258.76H503.72V260.73H526.93V261.86H550.14V262.42H573.34V262.7H596.55V263.55H619.76V264.42H642.97V265.29H666.17V266.18H689.38V266.18H712.59V266.18H735.79V266.48H759.0V267.08" fill="none" stroke="#B39AFC" stroke-width="3" stroke-linejoin="round"/><circle fill="#B39AFC" cx="225.24" cy="234.51" r="5"/>
+<text x="804" y="235" fill="#B39AFC" font-family="Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start">24.4%</text>
+<text x="804" y="259" fill="#f1f1ff" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">Re-entries</text>
+<text x="86" y="339" fill="#E2E5F1" font-family="Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">Consecutive days on the chart</text>
+<text x="760" y="339" fill="#B2B7D0" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="end">Kaplan-Meier estimates</text>
+</svg>
