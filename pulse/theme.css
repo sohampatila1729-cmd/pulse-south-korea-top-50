@@ -1,0 +1,74 @@
+:root{--violet:#b29bff;--aqua:#59dbcf;--sub:#a5a9be;--line:#282a3b;--panel:#151722}
+[data-testid="stAppViewContainer"]{background:radial-gradient(ellipse at 55% -25%,#1b1832 0%,transparent 49%),#0c0d14}
+[data-testid="stHeader"]{background:transparent;height:2.4rem}
+[data-testid="stMainBlockContainer"]{max-width:1840px;padding:2.35rem 3.1vw 4rem}
+[data-testid="stSidebar"]{border-right:1px solid var(--line)}
+[data-testid="stSidebarUserContent"]{padding:0 .48rem 2rem}
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"]{gap:.55rem}
+[data-testid="stSidebar"] [data-testid="stWidgetLabel"] p{font-size:12px;color:#b9bbce}
+.brand{display:flex;align-items:center;gap:11px;margin-bottom:8px}
+.brand strong{font-size:24px;letter-spacing:3.4px;line-height:1;color:#fafaff}
+.mark{display:flex;align-items:center;justify-content:center;gap:3px;width:41px;height:41px;background:#ad96ff;border-radius:13px;transform:rotate(-7deg)}
+.mark i{border-radius:3px;background:#171428;width:3px}
+.kicker{font-size:10px;letter-spacing:1.85px;text-transform:uppercase;font-weight:700;color:#9296ab}
+.st-key-nav [role=radiogroup]{gap:3px;width:100%}
+.st-key-nav [role=radiogroup] label{width:100%;border-radius:9px;margin:0;padding:8px 11px;align-items:center;min-height:39px;transition:background .15s}
+.st-key-nav [role=radiogroup] label>div>div:first-child:not([data-testid]){display:none}
+.st-key-nav [role=radiogroup] label[data-testid="stRadioOption"]{width:100%!important;max-width:none;padding:5px 12px;min-height:37px}
+.st-key-nav [role=radiogroup] label>div{align-items:center}
+[data-testid="stSidebarHeader"]{margin-bottom:0!important;height:48px}
+[data-testid="stSidebar"] [data-testid="stDateInputFieldsScroller"]{font-size:14px}
+[data-testid="stSidebar"] [data-testid="stDateInputField"]{padding-inline:0}
+[data-testid="stMarkdownContainer"]:has(> :is(.brand,.kicker,.metrics,.callout,.panel-title,.top,.line,.note,.heading)){margin-bottom:0!important}
+[data-testid="stElementContainer"]:has(> .stMarkdown [data-testid="stMarkdownContainer"] > style:only-child){display:none}
+[data-testid="stMainBlockContainer"] [data-testid="stElementContainer"]:has(.metrics){padding-bottom:0}
+.st-key-panelactivity [data-testid="stVerticalBlock"],.st-key-paneltop [data-testid="stVerticalBlock"]{gap:10px}
+.st-key-nav [role=radiogroup] label p{font-size:14px!important;font-weight:500;color:#b6b8cc!important}
+.st-key-nav [role=radiogroup] label:has(input:checked){background:#2c2547}
+.st-key-nav [role=radiogroup] label:has(input:checked) p{color:#c5b2ff!important;font-weight:600}
+.st-key-nav [role=radiogroup] label:hover{background:#222335}
+.st-key-nav [role=radiogroup] label:has(input:focus-visible){outline:2px solid var(--violet)}
+.st-key-nav [data-testid="stMarkdownContainer"] span{margin-right:10px;vertical-align:middle;font-size:19px}
+.line{border-top:1px solid var(--line);margin:6px 0 10px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.market{font-weight:650;font-size:11px;letter-spacing:1.8px;color:#bbaaff;display:flex;align-items:center;gap:10px}
+.market b{height:7px;width:7px;background:var(--aqua);box-shadow:0 0 10px #59dbcf55;border-radius:100%}
+.dates{font-size:12px;color:#c2c3d3;font-variant-numeric:tabular-nums}
+.heading{font-size:clamp(29px,2.65vw,44px);letter-spacing:-1.55px;font-weight:680;line-height:1.13;margin:10px 0 7px}
+.subtitle{font-size:14px;color:var(--sub);line-height:1.5;margin-bottom:5px}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0}
+.tile{background:linear-gradient(115deg,#1b1d2c,#151620);border:1px solid #2c2e40;border-radius:16px;padding:17px 19px 16px;min-width:0;position:relative;overflow:hidden}
+.tile .number{font-size:clamp(26px,2.3vw,38px);font-weight:650;letter-spacing:-1px;line-height:1.2;margin:9px 0 4px}
+.tile .label{font-size:13px;color:#d1d2e0;font-weight:500;display:flex;align-items:center;gap:8px}
+.label i{width:8px;height:8px;border-radius:3px;display:inline-block;flex-shrink:0}
+.note{color:var(--sub);font-size:12px;line-height:1.5}
+[data-testid="stLayoutWrapper"]:has(> [data-testid="stVerticalBlockBorderWrapper"]) {min-width:0}
+div[class*="st-key-panel"]{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:19px 21px;overflow:hidden}
+.panel-title{font-size:18px;font-weight:620;letter-spacing:-.35px;line-height:1.35}
+.panel-desc{color:var(--sub);font-size:13px;line-height:1.45;margin-top:4px}
+.rankrow{display:flex;gap:12px;align-items:center;min-height:54px}
+.rankrow+.rankrow{border-top:1px solid #ffffff0c}
+.ord{font-size:12px;font-variant-numeric:tabular-nums;color:#85899e}
+.art{width:37px;height:37px;flex-shrink:0;border-radius:8px;box-shadow:inset 0 0 0 1px #ffffff20;background-size:cover;background-position:center}
+.tracklabel{flex:1;min-width:0}
+.tracklabel b,.tracklabel small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tracklabel b{font-size:13.5px;font-weight:570}.tracklabel small{color:#aaadc3;font-size:12px}
+.badge{font-weight:650;font-size:14px;color:var(--violet);font-variant-numeric:tabular-nums}
+.callout{padding:16px 19px;border-radius:13px;border:1px solid #393455;background:linear-gradient(110deg,#232038,#171924);font-size:14px;color:#d9d9ed;line-height:1.65}
+.callout strong{color:#c6b5ff}
+[data-testid="stCaptionContainer"] p{font-size:12px;color:#a5a9be}
+[data-testid="stSidebar"] [data-testid="stButton"] button{font-size:13px}
+@media (max-width:1140px){.tile{padding:14px 12px}.metrics{gap:9px}div[class*="st-key-panel"]{padding:16px 14px}.rankrow{gap:8px}}
+@media (max-width:970px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:700px){[data-testid="stMainBlockContainer"]{padding:3.4rem 1rem 3rem}.heading{letter-spacing:-1px}.tile .label{font-size:12px}.note{font-size:11px}.tile .number{font-size:26px}}
+
+@media (max-width:1050px){.st-key-panelactivity,.st-key-paneltop{min-width:0}.st-key-paneltop .ord{display:none}}
+
+.st-key-dates [data-range-field="start"]{padding-left:8px}
+.st-key-dates [role="spinbutton"]{padding-inline:1px}
+.st-key-nav [role="radiogroup"]>div{width:100%}
+.st-key-nav [role="radiogroup"] label[data-testid="stRadioOption"]{min-width:100%;box-sizing:border-box}
+@media (max-width:760px){
+    [data-testid="stSidebarUserContent"]{padding-inline:0}
+    .st-key-dates [data-testid="stDateInputFieldsScroller"]{font-size:13px}
+}
