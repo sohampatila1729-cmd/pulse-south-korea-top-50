@@ -1,0 +1,5 @@
+# Versions exercised by the local dashboard and its integration tests.
+streamlit==1.69.0
+pandas==2.3.3
+plotly==6.9.0
+numpy==2.4.6
